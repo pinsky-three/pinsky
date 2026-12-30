@@ -2,6 +2,7 @@
 name = "pinsky"
 version = "0.1.0"
 edition = "2021"
+license-file = "LICENSE"
 description = "Grow a 32 × 32 logo with overlapping Wave Function Collapse and check which patterns are new."
 
 [dependencies]

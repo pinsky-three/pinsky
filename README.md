@@ -55,3 +55,12 @@ Each run writes to `generated.png`, replacing the previous run and leaving `outp
 ## Credits
 
 Based on Maxim Gumin’s [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse). The generator uses [wfc-rs](https://github.com/nsmryan/wfc-rs), Rust bindings for [krychu/wfc](https://github.com/krychu/wfc).
+
+## License
+
+The code is available under the [MIT License](LICENSE).
+
+**Pinsky logo and artwork © 2024–2026 Bregy Malpartida. All rights reserved.**
+The MIT License excludes all visual assets in this repository, including the
+[logo tiles](images/), the output PNGs in the repository root and the
+[illustration](docs/patterns.png). Please ask for permission before reusing them.
